@@ -1,0 +1,13 @@
+Here is a list of packages using python-semantic-release. Please add your package and list which CI you use to release, so that others can check out your config if they want to try it out.
+
+--------------------------------------
+
+| **Package:** | **CI service/local** |
+|--------------|:----------------------:|
+|[relekang/python-semantic-release][]| frigg |
+
+
+
+
+<!-- Put links down here -->
+[relekang/python-semantic-release]: https://github.com/relekang/python-semantic-release
