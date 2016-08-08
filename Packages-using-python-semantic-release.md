@@ -5,9 +5,11 @@ Here is a list of packages using python-semantic-release. Please add your packag
 | **Package:** | **CI service/local** |
 |--------------|:----------------------:|
 |[relekang/python-semantic-release][]| frigg |
+|[honzajavorek/fiobank][]| Travis CI |
 
 
 
 
 <!-- Put links down here -->
 [relekang/python-semantic-release]: https://github.com/relekang/python-semantic-release
+[honzajavorek/fiobank]: https://github.com/honzajavorek/fiobank
