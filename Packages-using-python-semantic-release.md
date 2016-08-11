@@ -6,10 +6,11 @@ Here is a list of packages using python-semantic-release. Please add your packag
 |--------------|:----------------------:|
 |[relekang/python-semantic-release][]| frigg |
 |[honzajavorek/fiobank][]| Travis CI |
-
+|[honzajavorek/danube-delta][]| Travis CI |
 
 
 
 <!-- Put links down here -->
 [relekang/python-semantic-release]: https://github.com/relekang/python-semantic-release
 [honzajavorek/fiobank]: https://github.com/honzajavorek/fiobank
+[honzajavorek/danube-delta]: https://github.com/honzajavorek/danube-delta
